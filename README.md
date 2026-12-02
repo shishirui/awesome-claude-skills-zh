@@ -248,6 +248,10 @@
   **什么时候用：** 想要 Claude 生成不像"AI 默认审美"的视觉输出时——能产出更接近 Claude.ai 官方风格的设计。
   **作者：** [@jiji262](https://github.com/jiji262)　**标签：** `HTML` `原型` `landing page` `海报`
 
+- **[anime-shoushu-pv](https://github.com/saveacd/anime-shoushu-pv)** — 二次元手书 / 有限动画 PV 全自主 AI 导演技能：反流水线 7 类需求路由，内置分镜节奏、タメとツメ作画表演、日系动画摄影处理（透过光 / 色トレス / Para 渐变）三本实战手册，支持真前背景 2.5D 视差、TPS + Verlet 物理与反 PPT 质检。
+  **什么时候用：** 想用 AI 制作真正能动起来的 B站/抖音二次元手书、手描きMAD 或 V家文字 PV，彻底摆脱静态图推拉的“动态 PPT 感”时。
+  **作者：** [@saveacd](https://github.com/saveacd)　**标签：** `二次元手书` `有限动画` `日系后期` `2.5D视差` `视频`
+
 ---
 
 ## 通用 Prompt 模板
