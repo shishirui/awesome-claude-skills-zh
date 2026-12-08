@@ -128,6 +128,10 @@
   **什么时候用：** 批量做短视频字幕、信息流摘要时——中文短视频平台全覆盖。
   **作者：** [@imlewc](https://github.com/imlewc)　**标签：** `视频字幕` `Whisper` `抖音` `B站`
 
+- **[humanpen-skill](https://github.com/humanpen/humanpen-skill)** — 整份 DOCX/PPTX 原文改写（含阿拉伯语在内 35 语；不是机翻），保留排版/表格/引用；站点 https://humanpen.net/?utm_source=github_awesome&utm_medium=skill&utm_campaign=awesome-claude-skills-zh 。
+  **什么时候用：** 需要在 Claude Code 里对整份文档做原文改写、降 AI 痕迹或统一引用格式，而不是只粘贴段落时。
+  **作者：** [@humanpen](https://github.com/humanpen)　**标签：** `文档改写` `PPTX` `DOCX` `多语` `学术` `商业`
+
 ### 数据处理
 
 > CSV/Excel 处理、SQL 查询、数据清洗、可视化、报表生成等。
