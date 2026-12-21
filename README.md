@@ -224,6 +224,10 @@
   **什么时候用：** 写学位论文文献综述、需要 GB/T 7714 或 APA/PRISMA 规范时。
   **作者：** [@YANZHANLIN](https://github.com/YANZHANLIN)　**标签：** `文献综述` `学位论文` `PRISMA` `GB/T 7714`
 
+
+- **[ai-tutor](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor)** — 依据用户资料规划复习与测验，通过权限表管理需要确认和禁止的操作。
+  **什么时候用：** 围绕考试日期复习文件、先提示再作答，并记录学习进度时。
+  **作者：** [Lynote AI](https://github.com/lynote-ai)　**标签：** `学习` `Python` `权限`
 ### 设计与创意
 
 > UI/UX 评审、文案创作、命名建议、配色与排版、原型生成等。
