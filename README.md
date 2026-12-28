@@ -144,6 +144,10 @@
   **什么时候用：** 需要给老板出报表、把数据库查询结果整理成可发邮件的 Excel 时。
   **作者：** [@wwwzhouhui](https://github.com/wwwzhouhui)　**标签：** `合集` `Excel` `报表` `办公自动化`
 
+- **[leadsets-skills](https://github.com/leadsets/leadsets-skills)** — 面向 AI Agent 的开源 GTM 与 B2B 数据技能集，覆盖潜在客户清单构建、批量 CSV 联系人丰富、工作邮箱查找与验证、客户背景调研。（英文项目）
+  **什么时候用：** 需要用 Claude Code 做 B2B 客户调研、批量丰富 CSV 联系人数据或验证工作邮箱时。
+  **作者：** [@leadsets](https://github.com/leadsets)　**标签：** `B2B` `数据丰富` `CSV` `GTM`
+
 - **[finance-quant-skills](https://github.com/lzwme/finance-quant-skills)** — A 股量化交易 11 skill，覆盖 BaoStock/AKShare/Tushare/Backtrader/RQAlpha 等中文金融数据生态。
   **什么时候用：** 做 A 股量化策略、回测、因子研究、券商接口对接时——中文金融场景独此一家。
   **作者：** [@lzwme](https://github.com/lzwme)　**标签：** `量化` `A股` `回测` `金融`
